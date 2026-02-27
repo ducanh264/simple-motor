@@ -7,11 +7,11 @@ from matplotlib.widgets import Slider
 class SimpleMotor:
     def __init__(
         self,
-        J=0.05,          # inertia [kg*m^2]
-        b=0.15,           # damping coefficient
-        Kp=20.0,         # position gain
+        J=0.005,          # inertia [kg*m^2]
+        b=0.10,           # damping coefficient
+        Kp=30.0,         # position gain
         Kd=0.1,          # velocity gain
-        tau_max=5.0,     # max motor torque
+        tau_max=3.0,     # max motor torque
         dt=0.001,
         T=2.0,
     ):
